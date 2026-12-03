@@ -1,0 +1,36 @@
+{
+  "name": "aurelia-jewellery-store",
+  "version": "1.0.0",
+  "description": "Aurelia - full-stack e-commerce web app for gold, silver and diamond jewellery",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js",
+    "reset": "node server/seed.js --reset",
+    "images": "node tools/generate-images.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "ecommerce",
+    "jewellery",
+    "express",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.11.1",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
